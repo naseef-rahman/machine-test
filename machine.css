@@ -1,0 +1,51 @@
+body{
+    background-image: url(back.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.card{
+    background-color: black;
+    margin-top: 800px;
+
+}
+.card-header h3{
+ color: burlywood;
+ 
+}
+.navbar-nav li a:hover{
+color: chocolate;
+}
+.card-body{
+    background-color:rgb(198, 160, 233);
+}
+.container-fluid a:hover{
+    color: chocolate;
+}
+.card-header  ::first-letter{
+color: darkblue;
+font-size: 70px;
+}
+.conatiner1{
+    display:flex;
+    gap: 20px;
+    margin-top: 50px;
+}
+.side1{
+    width: 30%;
+    height: 100%;
+    gap: 50px;
+
+    
+}
+.side2{
+width: 70%;
+height: 100%;
+}
+
+.side1 ul li{
+    list-style: none;
+    
+}
+
